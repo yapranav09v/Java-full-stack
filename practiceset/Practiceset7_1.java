@@ -8,7 +8,7 @@ public class Practiceset7_1 {
         int result;
         for(int i=2; i<11; i++){
             result = n*i;
-            System.out.println(+result);
+            System.out.println("The table: "+ result);
         }
     }
     public static void main(String[] args){
